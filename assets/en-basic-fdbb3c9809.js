@@ -1,0 +1,2 @@
+function initEN(params){ document.querySelectorAll('.big').forEach((a,i)=>{const im=document.images[i+1];for(const ev of ['mouseenter','focus'])a.addEventListener(ev,()=>im.classList.add('on'));for(const ev of ['mouseleave','blur'])a.addEventListener(ev,()=>im.classList.remove('on'))});}
+initEN(location.hash.slice(1)||location.search);
